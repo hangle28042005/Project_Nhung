@@ -1,0 +1,6 @@
+TetrisGame
+- Cleaned project to target STM32CubeIDE + TouchGFX Designer workflow.
+- Added complete Tetris logic: 10x20 board, 7 tetrominoes, collision, line clear, score, level, next, hold, ghost, pause and game over.
+- Added Main Menu, High Score, How to Play, Pause popup and Game Over UI.
+- Added USER button Pause/Resume and touch controls for left, right, rotate, down, hard drop, hold and pause.
+- Added 7-bag randomizer, high score flash storage and buzzer feedback.

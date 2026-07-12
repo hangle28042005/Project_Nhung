@@ -1,0 +1,8 @@
+../../TouchGFX/target/STM32TouchController.hpp:36:7:STM32TouchController::~STM32TouchController()	1
+../../TouchGFX/target/STM32TouchController.hpp:36:7:virtual STM32TouchController::~STM32TouchController()	1
+C:/Users/lethithuhang/Downloads/2025.2/StopWatch/TetrisGame/TouchGFX/target/STM32TouchController.cpp:96:20:uint8_t TouchGFX_LastTouchSample(int32_t*, int32_t*)	5
+C:/Users/lethithuhang/Downloads/2025.2/StopWatch/TetrisGame/TouchGFX/target/STM32TouchController.cpp:136:9:uint8_t BSP_TS_Init(uint16_t, uint16_t)	2
+C:/Users/lethithuhang/Downloads/2025.2/StopWatch/TetrisGame/TouchGFX/target/STM32TouchController.cpp:57:6:virtual void STM32TouchController::init()	1
+C:/Users/lethithuhang/Downloads/2025.2/StopWatch/TetrisGame/TouchGFX/target/STM32TouchController.cpp:167:6:void BSP_TS_GetState(TS_StateTypeDef*)	14
+C:/Users/lethithuhang/Downloads/2025.2/StopWatch/TetrisGame/TouchGFX/target/STM32TouchController.cpp:66:20:uint8_t TouchGFX_TouchSample(int32_t*, int32_t*)	7
+C:/Users/lethithuhang/Downloads/2025.2/StopWatch/TetrisGame/TouchGFX/target/STM32TouchController.cpp:114:6:virtual bool STM32TouchController::sampleTouch(int32_t&, int32_t&)	1

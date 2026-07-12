@@ -1,0 +1,118 @@
+../../Middlewares/ST/touchgfx/framework/include/touchgfx/Drawable.hpp:147:23:virtual touchgfx::Drawable* touchgfx::Drawable::getFirstChild()	1
+../../Middlewares/ST/touchgfx/framework/include/touchgfx/Drawable.hpp:315:18:virtual void touchgfx::Drawable::setX(int16_t)	1
+../../Middlewares/ST/touchgfx/framework/include/touchgfx/Drawable.hpp:327:18:virtual void touchgfx::Drawable::setY(int16_t)	1
+../../Middlewares/ST/touchgfx/framework/include/touchgfx/Drawable.hpp:356:18:virtual void touchgfx::Drawable::setWidth(int16_t)	1
+../../Middlewares/ST/touchgfx/framework/include/touchgfx/Drawable.hpp:368:18:virtual void touchgfx::Drawable::setHeight(int16_t)	1
+../../Middlewares/ST/touchgfx/framework/include/touchgfx/Drawable.hpp:378:18:virtual void touchgfx::Drawable::childGeometryChanged()	1
+../../Middlewares/ST/touchgfx/framework/include/touchgfx/Drawable.hpp:389:18:virtual void touchgfx::Drawable::handleClickEvent(const touchgfx::ClickEvent&)	1
+../../Middlewares/ST/touchgfx/framework/include/touchgfx/Drawable.hpp:401:18:virtual void touchgfx::Drawable::handleGestureEvent(const touchgfx::GestureEvent&)	1
+../../Middlewares/ST/touchgfx/framework/include/touchgfx/Drawable.hpp:490:18:virtual void touchgfx::Drawable::handleDragEvent(const touchgfx::DragEvent&)	1
+../../Middlewares/ST/touchgfx/framework/include/touchgfx/Drawable.hpp:501:18:virtual void touchgfx::Drawable::handleTickEvent()	1
+../../Middlewares/ST/touchgfx/framework/include/touchgfx/Drawable.hpp:588:18:virtual void touchgfx::Drawable::moveTo(int16_t, int16_t)	1
+../../Middlewares/ST/touchgfx/framework/include/touchgfx/Drawable.hpp:703:18:virtual void touchgfx::Drawable::setupDrawChain(const touchgfx::Rect&, touchgfx::Drawable**)	1
+../../Middlewares/ST/touchgfx/framework/include/touchgfx/containers/Container.hpp:165:23:virtual touchgfx::Drawable* touchgfx::Container::getFirstChild()	1
+../../Middlewares/ST/touchgfx/framework/include/touchgfx/Screen.hpp:104:18:virtual void touchgfx::Screen::afterTransition()	1
+../../Middlewares/ST/touchgfx/framework/include/touchgfx/Screen.hpp:154:18:virtual void touchgfx::Screen::handleKeyEvent(uint8_t)	1
+../../Middlewares/ST/touchgfx/framework/include/touchgfx/containers/buttons/AbstractButtonContainer.hpp:114:18:virtual void touchgfx::AbstractButtonContainer::handlePressedUpdated()	1
+../../Middlewares/ST/touchgfx/framework/include/touchgfx/containers/buttons/AbstractButtonContainer.hpp:119:18:virtual void touchgfx::AbstractButtonContainer::handleAlphaUpdated()	1
+../../Middlewares/ST/touchgfx/framework/include/touchgfx/containers/buttons/AbstractButtonContainer.hpp:34:7:touchgfx::AbstractButtonContainer::~AbstractButtonContainer()	1
+../../Middlewares/ST/touchgfx/framework/include/touchgfx/containers/buttons/TouchButtonTrigger.hpp:35:7:touchgfx::TouchButtonTrigger::~TouchButtonTrigger()	1
+../../Middlewares/ST/touchgfx/framework/include/touchgfx/containers/buttons/BoxWithBorderButtonStyle.hpp:41:7:touchgfx::BoxWithBorderButtonStyle<touchgfx::TouchButtonTrigger>::~BoxWithBorderButtonStyle()	1
+../../Middlewares/ST/touchgfx/framework/include/touchgfx/Callback.hpp:357:8:touchgfx::Callback<Screen1View, const touchgfx::AbstractButtonContainer&>::~Callback()	1
+C:/Users/lethithuhang/Downloads/2025.2/StopWatch/TetrisGame/TouchGFX/gui/src/screen1_screen/Screen1View.cpp:84:13:bool pieceHasBlock(uint8_t, uint8_t, uint8_t, uint8_t)	4
+C:/Users/lethithuhang/Downloads/2025.2/StopWatch/TetrisGame/TouchGFX/gui/src/screen1_screen/parts/Screen1ViewInput.inc:4:6:virtual void Screen1View::handleClickEvent(const touchgfx::ClickEvent&)	1
+../../Middlewares/ST/touchgfx/framework/include/touchgfx/containers/buttons/BoxWithBorderButtonStyle.hpp:123:18:void touchgfx::BoxWithBorderButtonStyle<T>::handlePressedUpdated() [with T = touchgfx::TouchButtonTrigger]	3
+../../Middlewares/ST/touchgfx/framework/include/touchgfx/Callback.hpp:386:18:void touchgfx::Callback<dest_type, T1, void, void>::execute(T1) [with dest_type = Screen1View; T1 = const touchgfx::AbstractButtonContainer&]	2
+../../Middlewares/ST/touchgfx/framework/include/touchgfx/Callback.hpp:396:18:bool touchgfx::Callback<dest_type, T1, void, void>::isValid() const [with dest_type = Screen1View; T1 = const touchgfx::AbstractButtonContainer&]	3
+../../Middlewares/ST/touchgfx/framework/include/touchgfx/containers/buttons/BoxWithBorderButtonStyle.hpp:131:18:void touchgfx::BoxWithBorderButtonStyle<T>::handleAlphaUpdated() [with T = touchgfx::TouchButtonTrigger]	1
+../../Middlewares/ST/touchgfx/framework/include/touchgfx/containers/buttons/AbstractButtonContainer.hpp:34:7:virtual touchgfx::AbstractButtonContainer::~AbstractButtonContainer()	1
+../../Middlewares/ST/touchgfx/framework/include/touchgfx/containers/buttons/TouchButtonTrigger.hpp:35:7:virtual touchgfx::TouchButtonTrigger::~TouchButtonTrigger()	1
+../../Middlewares/ST/touchgfx/framework/include/touchgfx/containers/buttons/BoxWithBorderButtonStyle.hpp:41:7:virtual touchgfx::BoxWithBorderButtonStyle<touchgfx::TouchButtonTrigger>::~BoxWithBorderButtonStyle()	1
+../../Middlewares/ST/touchgfx/framework/include/touchgfx/Callback.hpp:357:8:virtual touchgfx::Callback<Screen1View, const touchgfx::AbstractButtonContainer&>::~Callback()	1
+C:/Users/lethithuhang/Downloads/2025.2/StopWatch/TetrisGame/TouchGFX/gui/src/screen1_screen/Screen1View.cpp:120:13:void configureLedOutput(GPIO_TypeDef*, uint16_t)	1
+C:/Users/lethithuhang/Downloads/2025.2/StopWatch/TetrisGame/TouchGFX/gui/src/screen1_screen/Screen1View.cpp:141:13:void stopPassiveBuzzerTone()	1
+../../TouchGFX/gui/include/gui/screen1_screen/Screen1View.hpp:17:13:Screen1View::~Screen1View()	18
+../../TouchGFX/gui/include/gui/screen1_screen/Screen1View.hpp:17:13:virtual Screen1View::~Screen1View()	1
+../../Middlewares/ST/touchgfx/framework/include/touchgfx/Drawable.hpp:121:18:virtual void touchgfx::Drawable::invalidateContent() const	2
+../../Middlewares/ST/touchgfx/framework/include/touchgfx/containers/buttons/AbstractButtonContainer.hpp:99:18:virtual void touchgfx::AbstractButtonContainer::executeAction()	3
+C:/Users/lethithuhang/Downloads/2025.2/StopWatch/TetrisGame/TouchGFX/gui/src/screen1_screen/Screen1View.cpp:157:13:0(uint16_t)	3
+../../Middlewares/ST/touchgfx/framework/include/touchgfx/widgets/Widget.hpp:45:18:virtual void touchgfx::Widget::getLastChild(int16_t, int16_t, touchgfx::Drawable**)	3
+../../Middlewares/ST/touchgfx/framework/include/touchgfx/Drawable.hpp:48:5:touchgfx::Drawable::Drawable()	1
+../../Middlewares/ST/touchgfx/framework/include/touchgfx/Drawable.hpp:343:10:void touchgfx::Drawable::setXY(int16_t, int16_t)	1
+../../Middlewares/ST/touchgfx/framework/include/touchgfx/Drawable.hpp:233:10:void touchgfx::Drawable::setPosition(int16_t, int16_t, int16_t, int16_t)	1
+../../Middlewares/ST/touchgfx/framework/include/touchgfx/widgets/Box.hpp:33:5:touchgfx::Box::Box()	1
+../../Middlewares/ST/touchgfx/framework/include/touchgfx/containers/buttons/AbstractButtonContainer.hpp:51:10:void touchgfx::AbstractButtonContainer::setPressed(bool)	1
+../../Middlewares/ST/touchgfx/framework/include/touchgfx/containers/buttons/TouchButtonTrigger.hpp:47:18:virtual void touchgfx::TouchButtonTrigger::handleClickEvent(const touchgfx::ClickEvent&)	5
+../../Middlewares/ST/touchgfx/framework/include/touchgfx/containers/buttons/AbstractButtonContainer.hpp:70:10:void touchgfx::AbstractButtonContainer::setAlpha(uint8_t)	1
+C:/Users/lethithuhang/Downloads/2025.2/StopWatch/TetrisGame/TouchGFX/gui/src/screen1_screen/parts/Screen1ViewUiHelpers.inc:49:6:void Screen1View::setHitButtonEnabled(touchgfx::BoxTouchButton&, bool)	2
+C:/Users/lethithuhang/Downloads/2025.2/StopWatch/TetrisGame/TouchGFX/gui/src/screen1_screen/parts/Screen1ViewInput.inc:486:6:void Screen1View::startHeldAction(ControlAction, uint32_t)	3
+C:/Users/lethithuhang/Downloads/2025.2/StopWatch/TetrisGame/TouchGFX/gui/src/screen1_screen/parts/Screen1ViewInput.inc:500:6:void Screen1View::stopHeldAction()	1
+C:/Users/lethithuhang/Downloads/2025.2/StopWatch/TetrisGame/TouchGFX/gui/src/screen1_screen/parts/Screen1ViewUiHelpers.inc:4:6:bool Screen1View::isInside(const touchgfx::Box&, int16_t, int16_t) const	4
+C:/Users/lethithuhang/Downloads/2025.2/StopWatch/TetrisGame/TouchGFX/gui/src/screen1_screen/parts/Screen1ViewUiHelpers.inc:11:6:bool Screen1View::hitControl(int16_t, int16_t, ControlAction&) const	6
+C:/Users/lethithuhang/Downloads/2025.2/StopWatch/TetrisGame/TouchGFX/gui/src/screen1_screen/parts/Screen1ViewUiHelpers.inc:36:6:void Screen1View::configureHitButton(touchgfx::BoxTouchButton&, int16_t, int16_t, uint16_t, uint16_t)	1
+C:/Users/lethithuhang/Downloads/2025.2/StopWatch/TetrisGame/TouchGFX/gui/src/screen1_screen/parts/Screen1ViewUiHelpers.inc:49:6:void Screen1View::setHitButtonEnabled(touchgfx::BoxTouchButton&, bool)	2
+C:/Users/lethithuhang/Downloads/2025.2/StopWatch/TetrisGame/TouchGFX/gui/src/screen1_screen/parts/Screen1ViewGame.inc:125:6:void Screen1View::findFullLines()	5
+C:/Users/lethithuhang/Downloads/2025.2/StopWatch/TetrisGame/TouchGFX/gui/src/screen1_screen/parts/Screen1ViewGame.inc:384:6:bool Screen1View::canPlace(uint8_t, uint8_t, int8_t, int8_t) const	8
+C:/Users/lethithuhang/Downloads/2025.2/StopWatch/TetrisGame/TouchGFX/gui/src/screen1_screen/parts/Screen1ViewGame.inc:337:6:bool Screen1View::movePiece(int8_t, int8_t)	2
+C:/Users/lethithuhang/Downloads/2025.2/StopWatch/TetrisGame/TouchGFX/gui/src/screen1_screen/parts/Screen1ViewGame.inc:349:6:bool Screen1View::rotatePiece()	3
+C:/Users/lethithuhang/Downloads/2025.2/StopWatch/TetrisGame/TouchGFX/gui/src/screen1_screen/parts/Screen1ViewGame.inc:413:8:int8_t Screen1View::calculateGhostY() const	2
+C:/Users/lethithuhang/Downloads/2025.2/StopWatch/TetrisGame/TouchGFX/gui/src/screen1_screen/parts/Screen1ViewGame.inc:424:9:uint8_t Screen1View::startingLevel() const	2
+C:/Users/lethithuhang/Downloads/2025.2/StopWatch/TetrisGame/TouchGFX/gui/src/screen1_screen/parts/Screen1ViewGame.inc:439:9:uint8_t Screen1View::linesPerLevel() const	2
+C:/Users/lethithuhang/Downloads/2025.2/StopWatch/TetrisGame/TouchGFX/gui/src/screen1_screen/parts/Screen1ViewGame.inc:454:10:uint16_t Screen1View::fallInterval() const	4
+C:/Users/lethithuhang/Downloads/2025.2/StopWatch/TetrisGame/TouchGFX/gui/src/screen1_screen/parts/Screen1ViewGame.inc:485:6:void Screen1View::resetBag()	1
+C:/Users/lethithuhang/Downloads/2025.2/StopWatch/TetrisGame/TouchGFX/gui/src/screen1_screen/parts/Screen1ViewGame.inc:496:6:void Screen1View::refillBag()	21
+C:/Users/lethithuhang/Downloads/2025.2/StopWatch/TetrisGame/TouchGFX/gui/src/screen1_screen/parts/Screen1ViewGame.inc:604:9:uint8_t Screen1View::nextRandomPiece()	2
+C:/Users/lethithuhang/Downloads/2025.2/StopWatch/TetrisGame/TouchGFX/gui/src/screen1_screen/parts/Screen1ViewHardware.inc:394:6:void Screen1View::applyLedMask(uint8_t)	1
+C:/Users/lethithuhang/Downloads/2025.2/StopWatch/TetrisGame/TouchGFX/gui/src/screen1_screen/parts/Screen1ViewHardware.inc:326:6:void Screen1View::setBuzzer(uint16_t)	2
+C:/Users/lethithuhang/Downloads/2025.2/StopWatch/TetrisGame/TouchGFX/gui/src/screen1_screen/parts/Screen1ViewHardware.inc:437:6:void Screen1View::setSteadyLedMask(uint8_t)	1
+C:/Users/lethithuhang/Downloads/2025.2/StopWatch/TetrisGame/TouchGFX/gui/src/screen1_screen/Screen1View.cpp:522:6:virtual void Screen1View::tearDownScreen()	1
+C:/Users/lethithuhang/Downloads/2025.2/StopWatch/TetrisGame/TouchGFX/gui/src/screen1_screen/parts/Screen1ViewHardware.inc:443:6:void Screen1View::updateBuzzer(uint32_t)	21
+C:/Users/lethithuhang/Downloads/2025.2/StopWatch/TetrisGame/TouchGFX/gui/src/screen1_screen/parts/Screen1ViewHardware.inc:357:6:void Screen1View::playSound(SoundEffect)	9
+C:/Users/lethithuhang/Downloads/2025.2/StopWatch/TetrisGame/TouchGFX/gui/src/screen1_screen/parts/Screen1ViewSystem.inc:4:6:void Screen1View::beginScreenTransition()	1
+C:/Users/lethithuhang/Downloads/2025.2/StopWatch/TetrisGame/TouchGFX/gui/src/screen1_screen/parts/Screen1ViewGame.inc:4:6:void Screen1View::showMainMenu()	1
+C:/Users/lethithuhang/Downloads/2025.2/StopWatch/TetrisGame/TouchGFX/gui/src/screen1_screen/parts/Screen1ViewGame.inc:14:6:void Screen1View::showDifficultyScreen()	1
+C:/Users/lethithuhang/Downloads/2025.2/StopWatch/TetrisGame/TouchGFX/gui/src/screen1_screen/parts/Screen1ViewGame.inc:24:6:void Screen1View::showHighScoreScreen()	1
+C:/Users/lethithuhang/Downloads/2025.2/StopWatch/TetrisGame/TouchGFX/gui/src/screen1_screen/parts/Screen1ViewSystem.inc:10:6:bool Screen1View::updateScreenTransition(uint32_t)	3
+C:/Users/lethithuhang/Downloads/2025.2/StopWatch/TetrisGame/TouchGFX/gui/src/screen1_screen/parts/Screen1ViewSystem.inc:37:21:touchgfx::colortype Screen1View::transitionColor() const	5
+C:/Users/lethithuhang/Downloads/2025.2/StopWatch/TetrisGame/TouchGFX/gui/src/screen1_screen/parts/Screen1ViewSystem.inc:59:6:void Screen1View::drawScreenTransition(uint32_t)	2
+C:/Users/lethithuhang/Downloads/2025.2/StopWatch/TetrisGame/TouchGFX/gui/src/screen1_screen/parts/Screen1ViewSystem.inc:101:6:void Screen1View::loadHighScores()	4
+C:/Users/lethithuhang/Downloads/2025.2/StopWatch/TetrisGame/TouchGFX/gui/src/screen1_screen/parts/Screen1ViewSystem.inc:132:6:void Screen1View::recordFinalScore()	7
+C:/Users/lethithuhang/Downloads/2025.2/StopWatch/TetrisGame/TouchGFX/gui/src/screen1_screen/parts/Screen1ViewSystem.inc:171:6:void Screen1View::saveHighScores()	8
+C:/Users/lethithuhang/Downloads/2025.2/StopWatch/TetrisGame/TouchGFX/gui/src/screen1_screen/parts/Screen1ViewGame.inc:202:6:void Screen1View::finishGame()	2
+C:/Users/lethithuhang/Downloads/2025.2/StopWatch/TetrisGame/TouchGFX/gui/src/screen1_screen/parts/Screen1ViewGame.inc:69:6:void Screen1View::spawnPiece()	4
+C:/Users/lethithuhang/Downloads/2025.2/StopWatch/TetrisGame/TouchGFX/gui/src/screen1_screen/parts/Screen1ViewGame.inc:34:6:void Screen1View::startNewGame()	2
+C:/Users/lethithuhang/Downloads/2025.2/StopWatch/TetrisGame/TouchGFX/gui/src/screen1_screen/parts/Screen1ViewInput.inc:372:6:bool Screen1View::handleMenuButton(uint8_t)	12
+C:/Users/lethithuhang/Downloads/2025.2/StopWatch/TetrisGame/TouchGFX/gui/src/screen1_screen/parts/Screen1ViewInput.inc:440:6:bool Screen1View::handlePopupButton(uint8_t)	8
+C:/Users/lethithuhang/Downloads/2025.2/StopWatch/TetrisGame/TouchGFX/gui/src/screen1_screen/parts/Screen1ViewGame.inc:89:6:void Screen1View::lockPiece()	7
+C:/Users/lethithuhang/Downloads/2025.2/StopWatch/TetrisGame/TouchGFX/gui/src/screen1_screen/parts/Screen1ViewGame.inc:367:6:void Screen1View::hardDrop()	3
+C:/Users/lethithuhang/Downloads/2025.2/StopWatch/TetrisGame/TouchGFX/gui/src/screen1_screen/parts/Screen1ViewGame.inc:148:6:void Screen1View::commitLineClear()	9
+C:/Users/lethithuhang/Downloads/2025.2/StopWatch/TetrisGame/TouchGFX/gui/src/screen1_screen/parts/Screen1ViewGame.inc:216:6:bool Screen1View::handleAction(ControlAction)	19
+C:/Users/lethithuhang/Downloads/2025.2/StopWatch/TetrisGame/TouchGFX/gui/src/screen1_screen/parts/Screen1ViewInput.inc:48:6:bool Screen1View::handleScreenPress(int16_t, int16_t)	32
+C:/Users/lethithuhang/Downloads/2025.2/StopWatch/TetrisGame/TouchGFX/gui/src/screen1_screen/parts/Screen1ViewInput.inc:186:6:bool Screen1View::handleScreenPressWithTransforms(int16_t, int16_t)	10
+C:/Users/lethithuhang/Downloads/2025.2/StopWatch/TetrisGame/TouchGFX/gui/src/screen1_screen/parts/Screen1ViewHardware.inc:292:6:bool Screen1View::handleFallbackTouch(uint32_t)	4
+C:/Users/lethithuhang/Downloads/2025.2/StopWatch/TetrisGame/TouchGFX/gui/src/screen1_screen/parts/Screen1ViewInput.inc:505:6:bool Screen1View::handleHeldAction(uint32_t)	5
+C:/Users/lethithuhang/Downloads/2025.2/StopWatch/TetrisGame/TouchGFX/gui/src/screen1_screen/parts/Screen1ViewHardware.inc:189:6:bool Screen1View::handleHardwareCommand(ControlAction)	24
+C:/Users/lethithuhang/Downloads/2025.2/StopWatch/TetrisGame/TouchGFX/gui/src/screen1_screen/parts/Screen1ViewHardware.inc:4:6:bool Screen1View::handleHardwareEvents()	49
+C:/Users/lethithuhang/Downloads/2025.2/StopWatch/TetrisGame/TouchGFX/gui/src/screen1_screen/parts/Screen1ViewRender.inc:4:21:touchgfx::colortype Screen1View::pieceColor(uint8_t) const	8
+C:/Users/lethithuhang/Downloads/2025.2/StopWatch/TetrisGame/TouchGFX/gui/src/screen1_screen/parts/Screen1ViewRender.inc:19:21:touchgfx::colortype Screen1View::dimPieceColor(uint8_t) const	8
+C:/Users/lethithuhang/Downloads/2025.2/StopWatch/TetrisGame/TouchGFX/gui/src/screen1_screen/parts/Screen1ViewRender.inc:83:6:void Screen1View::hideGameArea()	7
+C:/Users/lethithuhang/Downloads/2025.2/StopWatch/TetrisGame/TouchGFX/gui/src/screen1_screen/parts/Screen1ViewRender.inc:142:6:void Screen1View::addHudGroup(touchgfx::Box*, uint8_t)	2
+C:/Users/lethithuhang/Downloads/2025.2/StopWatch/TetrisGame/TouchGFX/gui/src/screen1_screen/parts/Screen1ViewRender.inc:120:6:void Screen1View::addHudDigits()	3
+C:/Users/lethithuhang/Downloads/2025.2/StopWatch/TetrisGame/TouchGFX/gui/src/screen1_screen/parts/Screen1ViewRender.inc:178:6:void Screen1View::hideHudGroup(touchgfx::Box*, uint8_t)	3
+C:/Users/lethithuhang/Downloads/2025.2/StopWatch/TetrisGame/TouchGFX/gui/src/screen1_screen/parts/Screen1ViewRender.inc:155:6:void Screen1View::hideHudDigits()	4
+C:/Users/lethithuhang/Downloads/2025.2/StopWatch/TetrisGame/TouchGFX/gui/src/screen1_screen/parts/Screen1ViewRender.inc:272:6:void Screen1View::drawHudBack(uint8_t, int16_t, int16_t, uint16_t, uint16_t, touchgfx::colortype, uint8_t)	2
+C:/Users/lethithuhang/Downloads/2025.2/StopWatch/TetrisGame/TouchGFX/gui/src/screen1_screen/parts/Screen1ViewRender.inc:327:6:void Screen1View::drawHudDigit(touchgfx::Box*, uint8_t, int16_t, int16_t, uint8_t, touchgfx::colortype, bool)	4
+C:/Users/lethithuhang/Downloads/2025.2/StopWatch/TetrisGame/TouchGFX/gui/src/screen1_screen/parts/Screen1ViewRender.inc:288:6:void Screen1View::drawHudNumber(touchgfx::Box*, uint8_t, uint32_t, int16_t, int16_t, uint8_t, uint8_t, touchgfx::colortype, bool)	9
+C:/Users/lethithuhang/Downloads/2025.2/StopWatch/TetrisGame/TouchGFX/gui/src/screen1_screen/parts/Screen1ViewRender.inc:192:6:void Screen1View::drawDynamicStats()	11
+C:/Users/lethithuhang/Downloads/2025.2/StopWatch/TetrisGame/TouchGFX/gui/src/screen1_screen/parts/Screen1ViewRender.inc:371:6:void Screen1View::drawBoard(uint32_t)	9
+C:/Users/lethithuhang/Downloads/2025.2/StopWatch/TetrisGame/TouchGFX/gui/src/screen1_screen/parts/Screen1ViewRender.inc:406:6:void Screen1View::drawFallingPiece()	14
+C:/Users/lethithuhang/Downloads/2025.2/StopWatch/TetrisGame/TouchGFX/gui/src/screen1_screen/parts/Screen1ViewRender.inc:464:6:void Screen1View::drawPreview(uint8_t, uint8_t)	7
+C:/Users/lethithuhang/Downloads/2025.2/StopWatch/TetrisGame/TouchGFX/gui/src/screen1_screen/parts/Screen1ViewRender.inc:497:6:void Screen1View::drawLineClearEffects(uint32_t)	14
+C:/Users/lethithuhang/Downloads/2025.2/StopWatch/TetrisGame/TouchGFX/gui/src/screen1_screen/parts/Screen1ViewRender.inc:614:6:void Screen1View::drawControls()	2
+C:/Users/lethithuhang/Downloads/2025.2/StopWatch/TetrisGame/TouchGFX/gui/src/screen1_screen/parts/Screen1ViewRender.inc:672:6:void Screen1View::drawScreenHitAreas()	9
+C:/Users/lethithuhang/Downloads/2025.2/StopWatch/TetrisGame/TouchGFX/gui/src/screen1_screen/parts/Screen1ViewRender.inc:657:6:void Screen1View::drawOverlay()	3
+C:/Users/lethithuhang/Downloads/2025.2/StopWatch/TetrisGame/TouchGFX/gui/src/screen1_screen/parts/Screen1ViewRender.inc:34:6:void Screen1View::refreshScreen()	6
+C:/Users/lethithuhang/Downloads/2025.2/StopWatch/TetrisGame/TouchGFX/gui/src/screen1_screen/Screen1View.cpp:529:6:virtual void Screen1View::handleTickEvent()	10
+../../Middlewares/ST/touchgfx/framework/include/touchgfx/containers/buttons/BoxWithBorderButtonStyle.hpp:44:5:touchgfx::BoxWithBorderButtonStyle<T>::BoxWithBorderButtonStyle() [with T = touchgfx::TouchButtonTrigger]	1
+C:/Users/lethithuhang/Downloads/2025.2/StopWatch/TetrisGame/TouchGFX/gui/src/screen1_screen/Screen1View.cpp:306:1:Screen1View::Screen1View()	25
+C:/Users/lethithuhang/Downloads/2025.2/StopWatch/TetrisGame/TouchGFX/gui/src/screen1_screen/Screen1View.cpp:379:6:virtual void Screen1View::setupScreen()	14
